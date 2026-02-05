@@ -11,10 +11,6 @@ Language = "Python"
 
 
 
-
-
-
-
 print(school)
 print(firstname,Lastname)
 print(num1 + num2)
