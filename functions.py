@@ -39,15 +39,15 @@ dog(14,"Peter","Siberian Husky")
 
 
 #A program to display details of five employees at eMobilis use a user-define function with the help of parameters and argument
-#Details- fullname, potion, gender, age
+#Details- fullname, position, gender, age
 
 
 
-def employees(fullname,potion,gender, age):
-       print(fullname,potion,gender, age)
+def employees(fullname,position,gender, age):
+       print(fullname,position,gender, age)
 employees("liann white","lecturer Data science", "female", 34)
 employees("Glory Akinyi","lecturer MIT", "female", 32)
-employees("Dancun lukalia","lecturer Cyber security", "male", 28)
+employees("Duncan lukalia","lecturer Cyber security", "male", 28)
 employees("Daniel Gichiu","Receptionist", "male", 30)
 employees("Noah Lott","Managing Director", "male", 36)
 
