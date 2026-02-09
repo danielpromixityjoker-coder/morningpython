@@ -43,7 +43,7 @@ dog(14,"Peter","Siberian Husky")
 
 
 
-def employees(fullname,potion,gender, age)
+def employees(fullname,potion,gender, age):
        print(fullname,potion,gender, age)
 employees("liann white","lecturer Data science", "female", 34)
 employees("Glory Akinyi","lecturer MIT", "female", 32)
