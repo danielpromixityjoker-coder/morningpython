@@ -8,7 +8,7 @@ try :
 except :
        print("something went wrong")
 
-finally:
+
 
 
 
